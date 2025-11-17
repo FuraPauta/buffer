@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MBi - Mind Blowing Innovative</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background-color: #f5f5dc;
+            color: #1a1a1a;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 40px 0 60px;
+            border-bottom: 1px solid #d0d0d0;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: normal;
+        }
+
+        nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: #1a1a1a;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        nav a:hover {
+            opacity: 0.6;
+        }
+
+        .hero {
+            padding: 60px 0;
+            border-bottom: 1px solid #d0d0d0;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .section {
+            padding: 60px 0;
+            border-bottom: 1px solid #d0d0d0;
+        }
+
+        .section h2 {
+            font-size: 20px;
+            font-weight: normal;
+            margin-bottom: 40px;
+        }
+
+        .article {
+            margin-bottom: 50px;
+        }
+
+        .article h3 {
+            font-size: 18px;
+            font-weight: normal;
+            margin-bottom: 10px;
+        }
+
+        .article-date {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .article p {
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+
+        .article a {
+            color: #1a1a1a;
+            text-decoration: underline;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+            gap: 20px 30px;
+            margin-bottom: 30px;
+        }
+
+        .team-member {
+            font-size: 16px;
+        }
+
+        .team-bio {
+            margin-top: 30px;
+            padding: 30px;
+            background-color: rgba(0, 0, 0, 0.03);
+            border-radius: 4px;
+        }
+
+        .team-bio h3 {
+            font-size: 18px;
+            font-weight: normal;
+            margin-bottom: 15px;
+        }
+
+        .team-bio p {
+            font-size: 16px;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .cta-text {
+            font-size: 16px;
+            line-height: 1.7;
+            font-style: italic;
+            margin-top: 20px;
+        }
+
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #1a1a1a;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        .company-name {
+            margin-top: 20px;
+            font-size: 16px;
+        }
+
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+                align-items: flex-start;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>MBi - Mind Blowing Innovative</h1>
+                <nav>
+                    <a href="#home">Home</a>
+                    <a href="#research">Research</a>
+                    <a href="#team">Time</a>
+                </nav>
+            </div>
+        </header>
+
+        <section id="home" class="hero">
+            <p>
+                A MBi (Mind Blowing Innovative) transforma inteligência artificial em estratégia executável no mundo corporativo. Somos um grupo de estrategistas, analistas, cientistas de dados e construtores de metodologias desenvolvendo modelos fundamentais e algoritmos de análise para potencializar as decisões empresariais de hoje e as arquiteturas organizacionais do futuro. Nossa missão é estruturar o pensamento estratégico através da integração sinérgica de três sistemas — organização metodológica, exploração de soluções e validação lógica — criando uma ponte tangível entre a complexidade analítica da iA e a realidade pragmática dos negócios. Onde outros veem dados fragmentados e decisões isoladas, construímos sistemas integrados que revelam padrões, validam hipóteses e aceleram a transformação estratégica com rigor matemático e clareza executiva.
+            </p>
+        </section>
+
+        <section id="research" class="section">
+            <h2>Research</h2>
+
+            <!-- Artigo 1 - Placeholder -->
+            <div class="article">
+                <h3>Título do Artigo 1</h3>
+                <div class="article-date">Mês Dia, 2025</div>
+                <p>Breve descrição do artigo publicado no X/Twitter.</p>
+                <a href="https://x.com/FuraPauta/articles" target="_blank">Leia mais →</a>
+            </div>
+
+            <!-- Artigo 2 - Placeholder -->
+            <div class="article">
+                <h3>Título do Artigo 2</h3>
+                <div class="article-date">Mês Dia, 2025</div>
+                <p>Breve descrição do artigo publicado no X/Twitter.</p>
+                <a href="https://x.com/FuraPauta/articles" target="_blank">Leia mais →</a>
+            </div>
+
+            <!-- Artigo 3 - Placeholder -->
+            <div class="article">
+                <h3>Título do Artigo 3</h3>
+                <div class="article-date">Mês Dia, 2025</div>
+                <p>Breve descrição do artigo publicado no X/Twitter.</p>
+                <a href="https://x.com/FuraPauta/articles" target="_blank">Leia mais →</a>
+            </div>
+        </section>
+
+        <section id="team" class="section">
+            <h2>Time</h2>
+
+            <div class="team-bio">
+                <h3>Renato Kim Panelli - Fundador</h3>
+                <p>
+                    Empreendedor e engenheiro com mais de 25 anos de experiência integrando tecnologia, estratégia de negócios e inovação. Combina expertise técnica em engenharia de materiais com formação em administração pela Babson College (MBA) e conhecimento jurídico através de graduação em direito. Fundou a MBi - Mind Blowing Innovative, especializada em soluções baseadas em iA e estratégias de dados para transformação de negócios. Histórico comprovado em liderança de P&D, tendo gerenciado portfólios superiores a $250.000 anuais e desenvolvido produtos que geraram receitas acima de $15 milhões. Pesquisador com publicações e patentes em tecnologia automotiva, com expertise em metalurgia do pó, planejamento estratégico e design de algoritmos.
+                </p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Parceiros Estratégicos</h2>
+            <p>
+                Construímos resultados concretos para líderes que transformam mercados. Nossa metodologia já orientou decisões críticas em setores que vão de tecnologia a energia, de finanças a varejo. Empresas que buscam clareza estratégica em cenários complexos encontram em nossa abordagem — que integra organização metodológica, exploração sistemática de alternativas e validação lógica rigorosa — o caminho para decisões fundamentadas e resultados mensuráveis. Se sua organização enfrenta desafios estratégicos que demandam mais que consultoria convencional, convidamos você a descobrir como nossa arquitetura de pensamento estruturado pode acelerar sua transformação. Entre em contato e veja como podemos colaborar na construção de sua próxima vantagem competitiva.
+            </p>
+        </section>
+
+        <footer>
+            <p>Acompanhe-nos no <a href="https://x.com/MBi_digital" target="_blank">𝕏/Twitter em @MBi_digital</a></p>
+            <div class="company-name">MBi - Mind Blowing Innovative</div>
+        </footer>
+    </div>
+</body>
+</html>
